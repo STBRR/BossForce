@@ -1,0 +1,12 @@
+D:\Games\SPT\ModSource\BossForce\Client\bin\Release\net10.0\BossForce.Client.deps.json
+D:\Games\SPT\ModSource\BossForce\Client\bin\Release\net10.0\BossForce.Client.dll
+D:\Games\SPT\ModSource\BossForce\Client\bin\Release\net10.0\BossForce.Client.pdb
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.csproj.AssemblyReference.cache
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.AssemblyInfoInputs.cache
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.AssemblyInfo.cs
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.csproj.CoreCompileInputs.cache
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.dll
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\refint\BossForce.Client.dll
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.pdb
+D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\ref\BossForce.Client.dll

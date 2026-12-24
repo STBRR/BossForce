@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>BossForce.Client</AssemblyName>
+    <RootNamespace>BossForce.Client</RootNamespace>
+    <Version>1.1.1</Version>
+    <Core>..\..\..\BepInEx\core\</Core>
+    <Interop>..\..\..\BepInEx\interop\</Interop>
+    <Spt>..\..\..\BepInEx\plugins\sptushonka\</Spt>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Core)BepInEx.Core.dll;$(Core)BepInEx.Unity.IL2CPP.dll;$(Core)0Harmony.dll;$(Core)Il2CppInterop.Runtime.dll;$(Core)Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(Spt)SPTushonka.Common.dll;$(Spt)SPTushonka.Reflection.dll" Private="false" />
+    <Reference Include="$(Interop)*.dll" Private="false" />
+  </ItemGroup>
+</Project>
