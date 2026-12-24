@@ -10,3 +10,6 @@ D:\Games\SPT\ModSource\BossForce\Server\obj\Release\net10.0\BossForce.Server.dll
 D:\Games\SPT\ModSource\BossForce\Server\obj\Release\net10.0\refint\BossForce.Server.dll
 D:\Games\SPT\ModSource\BossForce\Server\obj\Release\net10.0\BossForce.Server.pdb
 D:\Games\SPT\ModSource\BossForce\Server\obj\Release\net10.0\ref\BossForce.Server.dll
+C:\Users\Liam\.claude\jobs\cbfde247\tmp\BossForce-Server\BossForce.Server.deps.json
+C:\Users\Liam\.claude\jobs\cbfde247\tmp\BossForce-Server\BossForce.Server.dll
+C:\Users\Liam\.claude\jobs\cbfde247\tmp\BossForce-Server\BossForce.Server.pdb

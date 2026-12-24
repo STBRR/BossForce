@@ -10,3 +10,9 @@ D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.dll
 D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\refint\BossForce.Client.dll
 D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\BossForce.Client.pdb
 D:\Games\SPT\ModSource\BossForce\Client\obj\Release\net10.0\ref\BossForce.Client.dll
+C:\Users\Liam\.claude\jobs\cbfde247\tmp\BossForce-Client\BossForce.Client.deps.json
+C:\Users\Liam\.claude\jobs\cbfde247\tmp\BossForce-Client\BossForce.Client.dll
+C:\Users\Liam\.claude\jobs\cbfde247\tmp\BossForce-Client\BossForce.Client.pdb
+C:\Users\Liam\AppData\Local\Temp\claude\s\679004952741\scratchpad\diagout\BossForce.Client.deps.json
+C:\Users\Liam\AppData\Local\Temp\claude\s\679004952741\scratchpad\diagout\BossForce.Client.dll
+C:\Users\Liam\AppData\Local\Temp\claude\s\679004952741\scratchpad\diagout\BossForce.Client.pdb
